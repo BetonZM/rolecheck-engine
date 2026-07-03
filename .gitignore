@@ -1,0 +1,6 @@
+*.exe
+*.test
+/tools/
+docs/node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
